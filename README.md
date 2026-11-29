@@ -7,27 +7,35 @@ Email: t.khanison04@gmail.com
 ## What I can do
 
 - Build a RAG chatbot end to end: PDF ingestion, chunking, embeddings in Supabase, retrieval, an LLM answer, and a FastAPI backend with login and rate limiting.
-- Turn video into predictions: pose extraction with MediaPipe, then a time-series model on top, running on live camera feeds.
+- Turn images and video into predictions: pose extraction with MediaPipe plus a time-series model on live cameras, and YOLOv8 + ResNet for seed images.
 - Ship a model as a working product: Python backend, React or Next.js frontend, Docker, deployed on Vercel, Railway, Render or Cloudflare.
-- Work with Thai and English text: PyThaiNLP, E5 retrieval, intent classification, sentiment.
+- Work with Thai and English text: PyThaiNLP, E5 retrieval, intent classification, WangchanBERTa sentiment, chatbots on LINE.
 
 ## Projects
 
 **Fall detection for an elderly care home** (senior project)
-MediaPipe extracts body pose from camera video and a time-series model decides whether someone has fallen. I built it as a Python desktop app, and it ran on four cameras at an elderly care home.
+MediaPipe extracts body pose from camera video and a time-series model decides whether someone has fallen (97% accuracy, 0.98 recall, 0.97 F1). I built it as a Python desktop app; it runs on four CCTV cameras at an elderly care home and sends email and LINE alerts.
+
+**Sun Ha Eat: LINE chatbot and KKU food map** · [code](https://github.com/KNS19/sunhaeat-line-bot) · [add on LINE](https://line.me/R/ti/p/@182muaey)
+Recommends food around Khon Kaen University from 107 shops. Gemini turns a Thai question into filters, Postgres + pgvector searches, and the bot replies in LINE with shop cards and a navigate button. A LIFF web app shows a KKU map that highlights the recommended shops. It remembers the conversation and rotates across Gemini keys when quota runs out. FastAPI, Neon, Railway. Rebuilt from a group NLP course project.
+
+**Rice seed variety and quality screening**
+1,044 images of two varieties (RD6 glutinous rice, Hom Mali 105), labelled good or defective. YOLOv8n finds each grain; I compared CNN, EfficientNet-B0 and ResNet50, and ResNet50 did best (86.7% on variety, 85.6% on quality). Team project.
 
 **Sila Municipality chatbot** · [live site](https://front-end-chat-bot-sigma.vercel.app) · [backend](https://github.com/KNS47/BackEnd_ChatBot) · [frontend](https://github.com/KNS47/FrontEnd_ChatBot)
 Answers residents' questions about the municipality. Staff upload PDFs, the backend embeds them into Supabase, and Gemini answers from the passages it finds. There is an admin page with usage stats. FastAPI, Supabase, Gemini, Vercel.
 
 **FoodAroundTH** · [live site](https://foodaroundth-web.peejea78.workers.dev)
-Restaurant finder for all of Thailand on a map: Next.js and MapLibre, a Hono API on Cloudflare Workers, Supabase/PostGIS for location queries. I'm adding a Thai/English chat in Python with E5 retrieval, intent classification and review sentiment.
+Restaurant finder for all of Thailand on a map: Next.js and MapLibre, a Hono API on Cloudflare Workers, Supabase/PostGIS for location queries. The Thai/English chat is in Python: E5 retrieval, an intent classifier trained on 1,900 examples, WangchanBERTa review sentiment, and Gemini for replies.
 
+**My name is Brian** · [code](https://github.com/KNS19/ProjectGame3D)
+A 3D survival game in Godot, made with two classmates for a game development course.
 
 ## Tools
 
 - ML: PyTorch, TensorFlow/Keras, scikit-learn, pandas, NumPy, MLflow
-- LLM and NLP: RAG, LangChain, Hugging Face Transformers, vector search, PyThaiNLP
-- Computer vision: MediaPipe, OCR, image preprocessing
+- LLM and NLP: RAG, LangChain, Gemini API, Hugging Face Transformers, pgvector, E5, WangchanBERTa, PyThaiNLP
+- Computer vision: MediaPipe, YOLOv8, ResNet, EfficientNet, OCR, image preprocessing
 - Backend and data: Python, FastAPI, Flask, PostgreSQL, Supabase, Redis, MySQL
 - Frontend: React, Next.js, JavaScript, HTML, CSS
 - Deployment: Docker, GitHub Actions, Vercel, Railway, Render, Cloudflare
