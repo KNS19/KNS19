@@ -28,9 +28,6 @@ Answers residents' questions about the municipality. Staff upload PDFs, the back
 **FoodAroundTH** · [live site](https://foodaroundth-web.peejea78.workers.dev)
 Restaurant finder for all of Thailand on a map: Next.js and MapLibre, a Hono API on Cloudflare Workers, Supabase/PostGIS for location queries. The Thai/English chat is in Python: E5 retrieval, an intent classifier trained on 1,900 examples, WangchanBERTa review sentiment, and Gemini for replies.
 
-**My name is Brian** · [code](https://github.com/KNS19/ProjectGame3D)
-A 3D survival game in Godot, made with two classmates for a game development course.
-
 ## Tools
 
 - ML: PyTorch, TensorFlow/Keras, scikit-learn, pandas, NumPy, MLflow
