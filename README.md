@@ -17,7 +17,7 @@ Email: t.khanison04@gmail.com
 MediaPipe extracts body pose from camera video and a time-series model decides whether someone has fallen (97% accuracy, 0.98 recall, 0.97 F1). I built it as a Python desktop app; it runs on four CCTV cameras at an elderly care home and sends email and LINE alerts.
 
 **Sun Ha Eat: LINE chatbot and KKU food map** · [code](https://github.com/KNS19/sunhaeat-line-bot) · [add on LINE](https://line.me/R/ti/p/@182muaey)
-Recommends food around Khon Kaen University from 107 shops. Gemini turns a Thai question into filters, Postgres + pgvector searches, and the bot replies in LINE with shop cards and a navigate button. A LIFF web app shows a KKU map that highlights the recommended shops. It remembers the conversation and rotates across Gemini keys when quota runs out. FastAPI, Neon, Railway. Rebuilt from a group NLP course project.
+A LINE chatbot that recommends restaurants around Khon Kaen University from Thai questions, using RAG (Gemini + Postgres/pgvector). It replies with shop cards and a navigate button, and a LIFF web app shows a KKU map that highlights the recommended shops. FastAPI, Neon, Railway.
 
 **Rice seed variety and quality screening**
 1,044 images of two varieties (RD6 glutinous rice, Hom Mali 105), labelled good or defective. YOLOv8n finds each grain; I compared CNN, EfficientNet-B0 and ResNet50, and ResNet50 did best (86.7% on variety, 85.6% on quality). Team project.
