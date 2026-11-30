@@ -1,6 +1,6 @@
 # Khanison Trisat (คณิศร ตรีศาสตร์)
 
-AI / ML engineer from Thailand, looking for an AI or ML engineering role. I studied Artificial Intelligence at the College of Computing, Khon Kaen University (2023–2026). Most of my projects were built for real users, not just for a grade.
+AI and ML engineer from Thailand, looking for an AI or ML engineering role. I studied Artificial Intelligence at the College of Computing, Khon Kaen University (2023–2026). Most of my projects were built for real users, not just for a grade.
 
 Email: t.khanison04@gmail.com · Portfolio: [khanison-portfolio.vercel.app](https://khanison-portfolio.vercel.app)
 
@@ -13,32 +13,33 @@ Email: t.khanison04@gmail.com · Portfolio: [khanison-portfolio.vercel.app](http
 
 ## Projects
 
-**Fall detection for an elderly care home** (senior project)
+**Fall detection for an elderly care home** (senior project) · Nov 2025 – Oct 2026
 MediaPipe extracts body pose from camera video and a time-series model decides whether someone has fallen (97% accuracy, 0.98 recall, 0.97 F1). I built it as a Python desktop app; it runs on four CCTV cameras at an elderly care home and sends email and LINE alerts.
 
-**Sun Ha Eat: LINE chatbot and KKU food map** · [code](https://github.com/KNS19/sunhaeat-line-bot) · [add on LINE](https://line.me/R/ti/p/@182muaey)
+**Sila Municipality chatbot** · [live site](https://front-end-chat-bot-sigma.vercel.app) · [backend](https://github.com/KNS47/BackEnd_ChatBot) · [frontend](https://github.com/KNS47/FrontEnd_ChatBot) · Jan – Feb 2026
+Answers residents' questions about the municipality. Staff upload PDFs, the backend embeds them into Supabase, and Gemini answers from the passages it finds. There is an admin page with usage stats. FastAPI, Supabase, Gemini, Vercel.
+
+**Sun Ha Eat: LINE chatbot and KKU food map** · [code](https://github.com/KNS19/sunhaeat-line-bot) · [add on LINE](https://line.me/R/ti/p/@182muaey) · Aug – Oct 2024
 A LINE chatbot that recommends restaurants around Khon Kaen University from Thai questions, using RAG (Gemini + Postgres/pgvector). It replies with shop cards and a navigate button, and a LIFF web app shows a KKU map that highlights the recommended shops. FastAPI, Neon, Railway.
 
-**Rice seed variety and quality screening**
+**Rice seed variety and quality screening** · Jan – Feb 2025
 1,044 images of two varieties (RD6 glutinous rice, Hom Mali 105), labelled good or defective. YOLOv8n finds each grain; I compared CNN, EfficientNet-B0 and ResNet50, and ResNet50 did best (86.7% on variety, 85.6% on quality). Team project.
 
 **Portfolio site with an AI assistant** · [live site](https://khanison-portfolio.vercel.app) · [code](https://github.com/KNS19/portfolio) · [model](https://huggingface.co/KhanisonKNS/portfolio-intent)
 Answers recruiters' questions about my work in Thai or English. A `multilingual-e5-small` intent classifier I fine-tuned (95% on a held-out set) picks the topic, retrieval pulls only that part of my profile, and one Gemini call writes the answer. React + Three.js frontend, FastAPI on Vercel, classifier served as int8 ONNX on Render.
-
-**Sila Municipality chatbot** · [live site](https://front-end-chat-bot-sigma.vercel.app) · [backend](https://github.com/KNS47/BackEnd_ChatBot) · [frontend](https://github.com/KNS47/FrontEnd_ChatBot)
-Answers residents' questions about the municipality. Staff upload PDFs, the backend embeds them into Supabase, and Gemini answers from the passages it finds. There is an admin page with usage stats. FastAPI, Supabase, Gemini, Vercel.
 
 **FoodAroundTH** · [live site](https://foodaroundth-web.peejea78.workers.dev)
 Restaurant finder for all of Thailand on a map: Next.js and MapLibre, a Hono API on Cloudflare Workers, Supabase/PostGIS for location queries. The Thai/English chat is in Python: E5 retrieval, an intent classifier trained on 1,900 examples, WangchanBERTa review sentiment, and Gemini for replies.
 
 ## Tools
 
-- ML: PyTorch, TensorFlow/Keras, scikit-learn, pandas, NumPy, MLflow
-- LLM and NLP: RAG, LangChain, Gemini API, Hugging Face Transformers, pgvector, E5, WangchanBERTa, PyThaiNLP
-- Computer vision: MediaPipe, YOLOv8, ResNet, EfficientNet, OCR, image preprocessing
-- Backend and data: Python, FastAPI, Flask, PostgreSQL, Supabase, Redis, MySQL
-- Frontend: React, Next.js, JavaScript, HTML, CSS
-- Deployment: Docker, GitHub Actions, Vercel, Railway, Render, Cloudflare
+- Programming: Python, SQL, JavaScript
+- Data: NumPy, pandas, data preprocessing and analysis
+- Machine learning and MLOps: scikit-learn, time-series modeling, transfer learning, MLflow, model evaluation
+- Deep learning and computer vision: PyTorch, TensorFlow/Keras, CNN, ResNet, EfficientNet, YOLOv8, MediaPipe, OpenCV, OCR
+- NLP and generative AI: LLMs, RAG, LangChain, Hugging Face, Gemini API, embedding models, WangchanBERTa, PyThaiNLP
+- Backend and databases: FastAPI, Flask, REST APIs, PostgreSQL, Supabase, pgvector
+- Deployment: Docker, Git, GitHub Actions, Railway, Vercel, Render, LINE Messaging API and LIFF
 
 ## Experience
 
