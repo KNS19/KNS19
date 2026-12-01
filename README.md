@@ -35,11 +35,11 @@ A map of restaurants across Thailand with a Thai/English chat that finds places 
 
 - Programming: Python, SQL, JavaScript
 - Data: NumPy, pandas, data preprocessing and analysis
-- Machine learning and MLOps: scikit-learn, time-series modeling, transfer learning, MLflow, model evaluation
-- Deep learning and computer vision: PyTorch, TensorFlow/Keras, CNN, ResNet, EfficientNet, YOLOv8, MediaPipe, OpenCV, OCR
-- NLP and generative AI: LLMs, RAG, LangChain, Hugging Face, Gemini API, embedding models, WangchanBERTa, PyThaiNLP
+- Machine learning and MLOps: time-series modeling, scikit-learn, transfer learning, MLflow
+- Deep learning and computer vision: PyTorch, TensorFlow/Keras, object detection, image classification, pose estimation, OpenCV, OCR
+- NLP and generative AI: LLMs, RAG, LangChain, Hugging Face, Gemini API, embedding models, Thai NLP (PyThaiNLP)
 - Backend and databases: FastAPI, Flask, REST APIs, PostgreSQL, Supabase, pgvector
-- Deployment: Docker, Git, GitHub Actions, Railway, Vercel, Render, LINE Messaging API and LIFF
+- Deployment: Docker, Git, GitHub Actions, Vercel, Railway, Cloudflare, LINE Messaging API and LIFF
 
 ## Experience
 
