@@ -22,8 +22,8 @@ Answers residents' questions about the municipality. Staff upload PDFs, the back
 **Sun Ha Eat: LINE chatbot and KKU food map** · [code](https://github.com/KNS19/sunhaeat-line-bot) · [add on LINE](https://line.me/R/ti/p/@182muaey) · Aug – Oct 2024
 A LINE chatbot that recommends restaurants around Khon Kaen University from Thai questions, using RAG (Gemini + Postgres/pgvector). It replies with shop cards and a navigate button, and a LIFF web app shows a KKU map that highlights the recommended shops. FastAPI, Neon, Railway.
 
-**Rice seed variety and quality screening** · [live site](https://rice-screening.vercel.app) · [code](https://github.com/KNS19/rice-seed-screening) · Jan – Feb 2025
-1,044 images of two varieties (RD6 glutinous rice, Hom Mali 105), labelled good or defective. YOLOv8n finds each grain; I compared CNN, EfficientNet-B0 and ResNet50, and ResNet50 did best (86.7% on variety, 85.6% on quality). Team project.
+**Rice seed screening web app** · [live site](https://rice-screening.vercel.app) · [code](https://github.com/KNS19/rice-seed-screening) · Jan – Feb 2025
+Finds each rice grain in a photo and tells its variety (RD6 or Hom Mali 105) and whether it is good or defective. YOLOv8n finds the grains and MobileNetV3 classifies them: 93.6% accuracy on variety and 88.6% on condition (140 test images). Works in the browser with photo, video or the live camera. Team project.
 
 **Portfolio site with an AI assistant** · [live site](https://khanison-portfolio.vercel.app) · [code](https://github.com/KNS19/portfolio) · [model](https://huggingface.co/KhanisonKNS/portfolio-intent)
 Answers recruiters' questions about my work in Thai or English. A `multilingual-e5-small` intent classifier I fine-tuned (95% on a held-out set) picks the topic, retrieval pulls only that part of my profile, and one Gemini call writes the answer. React + Three.js frontend, FastAPI on Vercel, classifier served as int8 ONNX on Render.
