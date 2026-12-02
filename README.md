@@ -37,8 +37,8 @@ A map of restaurants across Thailand with a Thai/English chat that finds places 
 - Data: NumPy, pandas, data preprocessing and analysis
 - Machine learning: time-series modeling, scikit-learn, transfer learning
 - Deep learning and computer vision: PyTorch, TensorFlow/Keras, object detection, image classification, pose estimation, OpenCV, OCR
-- NLP and generative AI: LLMs, RAG, LangChain, Hugging Face, Gemini API, embedding models, Thai NLP (PyThaiNLP)
-- Backend and databases: FastAPI, Flask, REST APIs, PostgreSQL, Supabase, pgvector
+- NLP and generative AI: LLMs, RAG, LangChain, Hugging Face, Gemini API, embedding models
+- Backend and databases: FastAPI, Flask, REST APIs, PostgreSQL, Supabase
 - Deployment: Docker, Git, GitHub Actions, Vercel, Railway, Cloudflare, LINE Messaging API and LIFF
 
 ## Experience
